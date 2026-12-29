@@ -1,16 +1,21 @@
-## Hi there 👋
+# Abdalla Elbardesy · عبد الله البرديسي
 
-<!--
-**abdallaelbardesy/abdallaelbardesy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sociology student at Ain Shams University in Cairo, and founder of **Science IDES** — an Arabic education and tech organization.
 
-Here are some ideas to get you started:
+- Student, Department of Sociology, Faculty of Arts, Ain Shams University
+- Founder & CEO of [Science IDES](https://scienceides.app) — [SCi Edu](https://edu.scienceides.app) for learners, [Kharbasha](http://kharbasha.scienceides.app) for teachers
+- Built **Socitop**, the study platform used by students in my department (notes, videos and exams per course)
+- Building **Science IDEs Player**, a Flutter app for watching course videos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Links
+
+- Personal site — [abdallaelbardesy.github.io](https://abdallaelbardesy.github.io)
+- LinkedIn — [abdalla-abosrea-2b79a8335](https://www.linkedin.com/in/abdalla-abosrea-2b79a8335)
+- Science IDES — [scienceides.app](https://scienceides.app) · [my page there](https://scienceides.app/team/abdalla-elbardesy)
+
+## Public repos
+
+- [science-ides-site](https://github.com/abdallaelbardesy/science-ides-site) — the Science IDES organization page
+- [sociology-attendance](https://github.com/abdallaelbardesy/sociology-attendance) — QR attendance system for the Sociology Department, Ain Shams University
+- [voicebox](https://github.com/abdallaelbardesy/voicebox) — open-source AI voice studio
+- [qiwam-privacy](https://github.com/abdallaelbardesy/qiwam-privacy) — privacy policy for the Qiwam app
