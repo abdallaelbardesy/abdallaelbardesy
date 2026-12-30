@@ -10,7 +10,7 @@ Sociology student at Ain Shams University in Cairo, and founder of **Science IDE
 ## Links
 
 - Personal site — [abdallaelbardesy.github.io](https://abdallaelbardesy.github.io)
-- LinkedIn — [abdalla-abosrea-2b79a8335](https://www.linkedin.com/in/abdalla-abosrea-2b79a8335)
+- LinkedIn — [abdalla-elbardesy-2b79a8335](https://www.linkedin.com/in/abdalla-elbardesy-2b79a8335)
 - Science IDES — [scienceides.app](https://scienceides.app) · [my page there](https://scienceides.app/team/abdalla-elbardesy)
 
 ## Public repos
